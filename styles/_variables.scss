@@ -1,0 +1,32 @@
+:root {
+  --color-dark: #000000;
+  --color-dark-alt: #231f20;
+  --color-gray-light: #cccccc;
+  --color-gray: #888888;
+  --color-gray-alt: #393532;
+  --color-light: #ffffff;
+  --color-light-acc: #f4f4f4;
+
+  --border: 1px solid var(--color-dark);
+  --border-light: 1px solid var(--color-light);
+  --border-radius-small: 8px;
+
+  --font-family-base: "Montserrat", sans-serif;
+  --font-family-alt: "Playfair Display", sans-serif;
+
+  // "container-width-large" variable may be useless! but also! Just in case!
+  --container-width-large: 1580px;
+  --container-width: 1200px;
+  --container-padding-x: 15px;
+
+  --section-padding-y: 60px;
+
+  --input-height: 52px;
+  --button-height: 56px;
+
+  --transition-duration: 0.2s;
+
+  @include mobile {
+    --section-padding-y: 30px;
+  }
+}

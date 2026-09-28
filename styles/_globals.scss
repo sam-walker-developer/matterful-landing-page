@@ -1,0 +1,38 @@
+body {
+  // include fluid text
+  font-family: var(--font-family-base);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-dark);
+  background-color: var(--color-light-acc);
+}
+
+a,
+button,
+input,
+textarea,
+svg * {
+  transition-duration: var(--transition-duration);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+
+h2 {
+  // Later when i start work on mobile version i should add a @fluid-text @mixin
+  font-size: clamp(25px, 1.87vw, 36px);
+}
+
+h3 {
+  // Later when i start work on mobile version i should add a @fluid-text @mixin
+  font-size: 30px;
+}

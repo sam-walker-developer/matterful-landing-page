@@ -1,0 +1,47 @@
+.hero {
+  --descriptionBodyWidth: 475px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 14px;
+  padding: 30px 80px 10px 80px;
+
+  @include pc-above {
+    padding: 30px 134px 0 204px;
+  }
+
+  @include desktop {
+    padding-inline: 80px;
+  }
+
+  @include mobile {
+    flex-direction: column;
+    padding-inline: 25px;
+  }
+
+  &--bg {
+    position: relative;
+    background: url("../../images/section-bg.png") center/cover no-repeat;
+  }
+
+  &__image {
+    max-width: 60%;
+    flex-shrink: 1;
+    object-fit: contain;
+
+    @include pc-above {
+      max-width: 100%;
+    }
+
+    @include tablet {
+      max-width: 50%;
+    }
+
+    @include mobile {
+      max-width: 100%;
+      padding-bottom: 5px;
+      order: -1;
+    }
+  }
+}
