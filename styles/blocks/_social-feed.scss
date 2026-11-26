@@ -1,0 +1,15 @@
+.social-feed {
+  --offsetBottom: 11px;
+
+  &__header {
+    max-width: 100%;
+    width: 800px;
+    margin-inline: auto;
+    margin-bottom: 22px;
+    padding-inline: 14px;
+  }
+
+  &__logo {
+    margin-bottom: 7px;
+  }
+}

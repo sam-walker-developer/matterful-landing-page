@@ -1,9 +1,14 @@
 :root {
   --color-dark: #000000;
   --color-dark-alt: #231f20;
-  --color-gray-light: #cccccc;
+
   --color-gray: #888888;
+  --color-gray-light: #cccccc;
   --color-gray-alt: #393532;
+
+  --color-gray-input: #999999;
+  --color-gray-input-border: #d8d8d8;
+
   --color-light: #ffffff;
   --color-light-acc: #f4f4f4;
 
@@ -20,13 +25,22 @@
   --container-padding-x: 15px;
 
   --section-padding-y: 60px;
+  --section-padding-y-big: 87px;
+
+  --offset-basic: 30px;
 
   --input-height: 52px;
-  --button-height: 56px;
+
+  --button-height: 46px;
+  --button-height-big: 56px;
 
   --transition-duration: 0.2s;
 
   @include mobile {
     --section-padding-y: 30px;
+  }
+
+  @include tablet {
+    --offset-basic: 15px;
   }
 }

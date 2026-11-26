@@ -1,5 +1,5 @@
 @mixin fluid-text($max: 36, $min: 16) {
-  font-size: clamp(#{$min}px, #{$max / 1440 * 100}vw, #{$max}px);
+  font-size: clamp(#{$min}px, #{$max / 1920 * 100}vw, #{$max}px);
 }
 
 @mixin reset-link {
@@ -17,6 +17,50 @@
   border: none;
 }
 
+@mixin button($color: #fff, $hover-color: #000, $font-size: 14px) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-block;
+  border: 1px solid $color;
+  background: transparent;
+  color: $color;
+  font-family: inherit; // у <button> по умолчанию свой шрифт
+  font-size: $font-size;
+  font-weight: 700;
+  text-decoration: none; // нужно для <a>
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--transition-duration);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: $color;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: var(--transition-duration);
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: $hover-color;
+
+    &::before {
+      transform: scaleX(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    &::before {
+      transition: none;
+    }
+  }
+}
+
 // I forgot for what to use this mixin!
 @mixin flex-center($isInline: false) {
   @if $isInline {
@@ -28,6 +72,12 @@
 
   justify-content: center;
   align-items: center;
+}
+
+@mixin flex-abs-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 @mixin abs-center {

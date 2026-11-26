@@ -1,0 +1,34 @@
+.gallery {
+  padding-inline: 15px;
+
+  @include mobile {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--offset-basic);
+  }
+
+  &__list {
+    gap: var(--offset-basic);
+
+    &:not(:last-child) {
+      margin-bottom: var(--offset-basic);
+    }
+
+    &--top {
+      align-items: end;
+      grid-template-columns: 1.24fr 2.65fr 2fr 2.43fr 1.67fr;
+    }
+
+    &--bottom {
+      grid-template-columns: 2fr 2.65fr 1.67fr 1.24fr 2.43fr;
+    }
+
+    @include mobile {
+      display: contents;
+    }
+  }
+
+  &__img {
+    width: 100%;
+  }
+}

@@ -1,13 +1,19 @@
 .section {
   --contentBodyWidth: 475px;
-  --contentTitleFontSize: 16px;
+
   --contentTitleLineHeight: 1.5;
-  --contentBrandFontSize: 36px;
   --contentBrandLineHeight: 1.16;
-  --contentDescriptionFontSize: 18px;
   --contentDescriptionLineHeight: 1.66;
 
-  padding-top: var(--section-padding-y);
+  --contentBrandFontSize: 36px;
+  --contentTitleFontSize: 16px;
+  --contentDescriptionFontSize: 18px;
+
+  margin-bottom: var(--section-padding-y);
+
+  &--margin-big {
+    margin-bottom: var(--section-padding-y-big);
+  }
 
   &__content {
     display: flex;
@@ -19,12 +25,11 @@
     &--alt {
       --contentBodyWidth: 610px;
 
-      display: flex;
-      flex-direction: column;
       align-items: center;
       max-width: var(--contentBodyWidth);
-      padding-top: 30px;
-      padding-bottom: 50px;
+      padding-top: 20px;
+      padding-inline: 15px;
+      padding-bottom: 35px;
     }
 
     @include mobile {
@@ -33,18 +38,8 @@
   }
 
   &__header {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  &__heading {
-    font-family: var(--font-family-alt);
+    @include flex-abs-center;
     margin-bottom: 30px;
-
-    @include mobile {
-      margin-bottom: 20px;
-    }
   }
 
   &__title {
@@ -53,23 +48,19 @@
     color: var(--color-gray);
     text-transform: uppercase;
 
-    @include mobile {
-      order: -3;
+    &--centered {
+      text-align: center;
     }
   }
 
   &__brand {
     font-family: var(--font-family-alt);
     font-weight: 700;
-    font-size: 36px;
+    font-size: var(--contentBrandFontSize);
     padding-bottom: 11px;
 
     &--alt {
       padding-bottom: 0px;
-    }
-
-    @include mobile {
-      order: -2;
     }
   }
 
@@ -92,5 +83,10 @@
     @include mobile {
       text-align: center;
     }
+  }
+
+  @include mobile {
+    --contentTitleFontSize: 14px;
+    --contentBrandFontSize: 30px;
   }
 }

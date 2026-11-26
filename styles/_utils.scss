@@ -26,3 +26,35 @@
     display: none !important;
   }
 }
+
+.u-header {
+  @include flex-abs-center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.title {
+  font-family: var(--font-family-alt);
+
+  &--offset {
+    margin-bottom: 11px;
+  }
+
+  &--alt {
+    color: var(--color-light);
+  }
+
+  @include mobile {
+    margin-bottom: 20px;
+  }
+}
+
+.description {
+  font-family: var(--font-family-base);
+  font-size: 18px;
+  line-height: 1.8;
+
+  &--alt {
+    color: var(--color-light);
+  }
+}

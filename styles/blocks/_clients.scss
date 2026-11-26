@@ -1,0 +1,57 @@
+.clients {
+  margin-bottom: 25px;
+
+  &__body {
+    @include flex-abs-center;
+    flex-direction: column;
+  }
+
+  &__header {
+    width: 770px;
+    max-width: 100%;
+    margin-bottom: 41px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+    margin-top: 15px;
+
+    @include tablet {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    @include mobile-s {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include mobile {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__toggle {
+    @include reset-button;
+    @include flex-abs-center;
+
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 53px;
+    padding: 15px;
+
+    &-label {
+      font-weight: 700;
+      font-size: 12px;
+      color: var(--color-gray-alt);
+      text-transform: uppercase;
+    }
+
+    &-icon {
+      display: block;
+      width: 16px;
+      height: 10px;
+      background-color: var(--color-dark);
+    }
+  }
+}

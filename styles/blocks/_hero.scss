@@ -7,17 +7,16 @@
   column-gap: 14px;
   padding: 30px 80px 10px 80px;
 
-  @include pc-above {
-    padding: 30px 134px 0 204px;
+  & .section__title {
+    @include mobile {
+      order: -3;
+    }
   }
 
-  @include desktop {
-    padding-inline: 80px;
-  }
-
-  @include mobile {
-    flex-direction: column;
-    padding-inline: 25px;
+  & .section__brand {
+    @include mobile {
+      order: -2;
+    }
   }
 
   &--bg {
@@ -43,5 +42,18 @@
       padding-bottom: 5px;
       order: -1;
     }
+  }
+
+  @include pc-above {
+    padding: 30px 134px 0 204px;
+  }
+
+  @include desktop {
+    padding-inline: 80px;
+  }
+
+  @include mobile {
+    flex-direction: column;
+    padding-inline: 25px;
   }
 }

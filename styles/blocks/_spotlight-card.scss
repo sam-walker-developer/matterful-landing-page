@@ -1,6 +1,10 @@
 .spotlight__card {
-  width: 100%;
   display: flex;
+  width: 670px;
+  max-width: 100%;
   flex-direction: column;
   align-items: center;
+  background-color: var(--color-light);
+  border-radius: var(--border-radius-small);
+  overflow: hidden;
 }

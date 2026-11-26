@@ -3,19 +3,6 @@
 
   display: grid;
   grid-template-columns: repeat(var(--gridColumns), 1fr);
-  gap: 30px;
-  grid-template-areas:
-    ". item-1"
-    "item-2 item-3"
-    "item-4 item-5"
-    "item-6 ."
-    "item-7 item-8"
-    "item-9 item-10"
-    "item-11 item-12";
-
-  @include mobile {
-    gap: 15px;
-  }
 
   &__item {
     @for $i from 1 through 12 {
@@ -24,6 +11,7 @@
       }
     }
   }
+
   // @for loop in SASS - review this lesson - "loop function in SASS"
   @for $i from 2 through 12 {
     &--#{$i} {

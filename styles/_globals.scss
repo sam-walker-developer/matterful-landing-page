@@ -27,12 +27,8 @@ h4 {
   font-weight: 700;
 }
 
-h2 {
+h2,
+.h2 {
   // Later when i start work on mobile version i should add a @fluid-text @mixin
   font-size: clamp(25px, 1.87vw, 36px);
-}
-
-h3 {
-  // Later when i start work on mobile version i should add a @fluid-text @mixin
-  font-size: 30px;
 }

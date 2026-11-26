@@ -8,8 +8,8 @@ $tablet-above: 1024px;
 $tablet: 1023px;
 
 $mobile-above: 768px;
+$mobile-s: 786px;
 $mobile: 767px;
-
 //
 
 @mixin pc-above {
@@ -50,6 +50,12 @@ $mobile: 767px;
 
 @mixin mobile-above {
   @media (min-width: $mobile-above) {
+    @content;
+  }
+}
+
+@mixin mobile-s {
+  @media (max-width: $mobile-s) {
     @content;
   }
 }

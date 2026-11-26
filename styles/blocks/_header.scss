@@ -1,5 +1,6 @@
 .header {
-  padding-top: 60px;
+  padding-top: var(--section-padding-y);
+  margin-bottom: var(--section-padding-y);
 
   @include tablet {
     padding-top: 30px;

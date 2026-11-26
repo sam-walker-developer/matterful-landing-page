@@ -3,56 +3,47 @@
 
   &__list {
     display: flex;
-    flex-direction: row;
-    align-items: stretch;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: start;
+  }
+
+  &__item {
+    width: 100%;
+    display: flex;
     gap: var(--listOffset);
 
     &:not(:first-child) {
       margin-top: var(--listOffset);
     }
 
-    &:first-child {
-      .spotlight__item--alt:first-child {
-        @include tablet-above {
-          margin-left: auto;
-          margin-right: var(--listOffset);
-        }
+    @include tablet-above {
+      &:not(:last-child):nth-child(odd),
+      &:first-child {
+        flex-direction: row-reverse;
       }
     }
 
     @include tablet {
       flex-direction: column;
-      flex-wrap: nowrap;
+      justify-content: center;
+      align-items: center;
     }
   }
 
-  &__list:nth-of-type(2) {
-    .spotlight__item--alt {
-      &:nth-last-child(1 of .spotlight__item--alt) {
-        max-width: 570px;
-      }
-    }
+  &__image {
+    min-width: 100%;
   }
 
-  &__item {
-    display: flex;
-    overflow: hidden;
+  &__bg-image {
     border-radius: var(--border-radius-small);
 
-    &--alt {
-      max-width: 670px;
-      background-color: var(--color-light);
-
-      &:not(:has(> img:only-child)) img {
-        width: 100%;
-      }
+    @include tablet-above {
+      flex-grow: 1;
+      min-width: 0;
     }
 
     @include tablet {
-      &--alt {
-        max-width: 100%;
-      }
+      width: 670px;
     }
   }
 }
