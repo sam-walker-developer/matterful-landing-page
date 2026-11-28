@@ -1,14 +1,4 @@
 .section {
-  --contentBodyWidth: 475px;
-
-  --contentTitleLineHeight: 1.5;
-  --contentBrandLineHeight: 1.16;
-  --contentDescriptionLineHeight: 1.66;
-
-  --contentBrandFontSize: 36px;
-  --contentTitleFontSize: 16px;
-  --contentDescriptionFontSize: 18px;
-
   margin-bottom: var(--section-padding-y);
 
   &--margin-big {
@@ -19,21 +9,17 @@
     display: flex;
     flex-direction: column;
     align-items: start;
-    max-width: var(--contentBodyWidth);
+    max-width: var(--content-body-width);
     padding-left: 15px;
 
     &--alt {
-      --contentBodyWidth: 610px;
+      --content-body-width: 610px;
 
       align-items: center;
-      max-width: var(--contentBodyWidth);
+      max-width: var(--content-body-width);
       padding-top: 20px;
       padding-inline: 15px;
       padding-bottom: 35px;
-    }
-
-    @include mobile {
-      display: contents;
     }
   }
 
@@ -43,8 +29,8 @@
   }
 
   &__title {
-    font-size: var(--contentTitleFontSize);
-    line-height: var(--contentTitleLineHeight);
+    font-size: var(--content-title-font-size);
+    line-height: var(--content-title-line-height);
     color: var(--color-gray);
     text-transform: uppercase;
 
@@ -56,7 +42,7 @@
   &__brand {
     font-family: var(--font-family-alt);
     font-weight: 700;
-    font-size: var(--contentBrandFontSize);
+    font-size: var(--content-brand-font-size);
     padding-bottom: 11px;
 
     &--alt {
@@ -76,17 +62,12 @@
     }
 
     @include tablet {
-      max-width: var(--contentBodyWidth);
+      max-width: var(--content-body-width);
       font-size: 16px;
     }
 
     @include mobile {
       text-align: center;
     }
-  }
-
-  @include mobile {
-    --contentTitleFontSize: 14px;
-    --contentBrandFontSize: 30px;
   }
 }

@@ -13,6 +13,12 @@
     }
   }
 
+  .section__content {
+    @include mobile {
+      display: contents;
+    }
+  }
+
   & .section__brand {
     @include mobile {
       order: -2;
@@ -21,7 +27,7 @@
 
   &--bg {
     position: relative;
-    background: url("../../images/section-bg.png") center/cover no-repeat;
+    background: url("../images/section-bg.png") center/cover no-repeat;
   }
 
   &__image {
